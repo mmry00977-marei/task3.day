@@ -1,0 +1,5 @@
+git int 
+git add
+git commit -m "my first commit "
+git remote add origin https://github.com/mmry00977-marei/-day-3.git
+git push

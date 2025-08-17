@@ -228,3 +228,4 @@ let hasProgram=(trimmedName+displayName).includes("program");
 console.log("displayName =", displayName);
 console.log("hasProgram  =", hasProgram);
 
+console.log("hello git");
